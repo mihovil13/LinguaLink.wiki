@@ -2,6 +2,7 @@
 # LinguaLink
 
 Grupa <TG17.2>
+
 Tim: 
 Dario Jurgec / djurgec
 
@@ -18,4 +19,5 @@ Adam Šinjori / aSinjori
 Mia Zekić / miazze
 
 Nastavnik: Vlado Sruk
+
 

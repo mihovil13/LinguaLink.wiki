@@ -3,9 +3,9 @@
 ## Fakultet elektrotehnike i računarstva
 # LinguaLink
 
-Grupa <TG17.2>
+### Tim: <TG17.2>
 
-Tim: 
+### LinguaLink
 Dario Jurgec / djurgec
 
 Mihovil Mađerić / mihovil13

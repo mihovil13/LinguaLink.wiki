@@ -1,8 +1,8 @@
 | Rev. | Opis promjene/dodatka | Autori | Datum |
 |------| ----------------------|--------|-------|
 |0.1| Napravljen predložak | Mihovil Mađerić | 24.10.2024|
-|0.2||||
-|0.3||||
+|0.2|Prezentacija funkcijski nefunk. zahtjevi|Jurgec, Svjetličić, Stajku, Zekić| 23.10.2024.|
+|0.3|Specifikacija programske potpore|Jurgec, Mađerić, Martinović|29.10.2024.|
 |0.4||||
 |0.5||||
 |0.6||||

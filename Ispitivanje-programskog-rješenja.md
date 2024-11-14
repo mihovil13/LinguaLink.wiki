@@ -1,1 +1,0 @@
-Ispitivanje programskog rješenja

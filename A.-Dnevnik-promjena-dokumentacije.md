@@ -21,3 +21,4 @@
 |0.9.|Dovršavanje arhitekture i dizajna sustava| Zekić|14.11.2024.|
 |0.10.|Dijagrami razreda|Jurgec, Zekić|15.11.2024.|
 |0.11.|Pregled cijele dokumentacije i finalne izmjene|Martinović, Jurgec, Zekić|15.11.2024.|
+|0.12.|Tehnologije za implementaciju aplikacije|Jurgec|15.11.2025.|

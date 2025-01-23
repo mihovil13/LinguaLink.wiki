@@ -59,22 +59,22 @@
 |Arhitektura i dizajn sustava|||||||5|
 |Baza podataka||||||2|2|
 |Dijagram razreda|2||||||0.5|
-|Dijagram stanja||||||||
-|Dijagram aktivnosti||||||||
-|Dijagram komponenti||||||||
+|Dijagram stanja|||||||7|
+|Dijagram aktivnosti|||||||7|
+|Dijagram komponenti|||||||5|
 |Korištene tehnologije i alati|||||||0.1|
-|Ispitivanje programskog rješenja|||||||||
-|Dijagram razmještaja||||||||
-|Upute za puštanje u pogon||||||||
-|Dnevnik sastajanja||1||||||
-|Zaključak i budući rad||||||||
-|Popis literature||||||||
+|Ispitivanje programskog rješenja||||||||12|
+|Dijagram razmještaja|||||||7|
+|Upute za puštanje u pogon|||||||3|
+|Dnevnik sastajanja||1|||||1|
+|Zaključak i budući rad|||||||0.5|
+|Popis literature|||||||1|
 |Učenje novih tehnologija|20|20|20|20|20|20|20|
-|Izrada korisničkog sučelja|1||10|10|10|||
-|Povezivanje s bazom||3||||3||
-|Izrada backend|2|15||||15|2|
-|Izrada frontend|8|||2||||
-|Postavljanje na server||4|||2|||
+|Izrada korisničkog sučelja|5||30|15|15|||
+|Povezivanje s bazom||10||||20|10|
+|Izrada backend|7|30||||30|7|
+|Izrada frontend|25|||15|10|||
+|Postavljanje na server||10|||2|||
 
 
 ***

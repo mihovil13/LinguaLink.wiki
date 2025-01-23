@@ -31,7 +31,7 @@
 > * Rasprava o daljnjim zadacima
 
 ### 5.	Sastanak
-* Datum: 14. siječnja 2025.
+* Datum: 7. siječnja 2025.
 * Prisustvovali: A. Stajku, A. Šinjori, B. Svjetličić, D. Jurgec, M. Mađerić, M. Zekić
 * Teme sastanka:
 > * Podjela zadataka

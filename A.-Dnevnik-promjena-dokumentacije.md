@@ -25,5 +25,7 @@
 |0.13.|Ispitivanje programskog rješenja|Zekić|16.1.2025.|
 |0.14.|Upute za puštanje u pogon|Zekić|18.1.2025.|
 |0.15.|Dijagram stanja|Zekić|19.1.2025.|
+|0.15.1.|Opis dijagrama stanja|Zekić|22.1.2025.|
 |0.16.|Dijagram aktivnosti|Zekić|19.1.2025.|
+|0.16.1.|Opis dijagrama aktivnosti|Zekić|22.1.2025.|
 |0.17.|Budući rad i zaključak|Zekić|20.1.2025.|

@@ -63,7 +63,7 @@
 |Dijagram aktivnosti|||||||7|
 |Dijagram komponenti|||||||5|
 |Korištene tehnologije i alati|||||||0.1|
-|Ispitivanje programskog rješenja||||||||12|
+|Ispitivanje programskog rješenja|||||||12||
 |Dijagram razmještaja|||||||7|
 |Upute za puštanje u pogon|||||||3|
 |Dnevnik sastajanja||1|||||1|

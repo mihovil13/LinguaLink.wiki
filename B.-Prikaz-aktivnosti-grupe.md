@@ -69,7 +69,7 @@
 |Dnevnik sastajanja||1||||||
 |Zaključak i budući rad||||||||
 |Popis literature||||||||
-|Učenje novih tehnologija|6|6|6|6|6|6|6|
+|Učenje novih tehnologija|20|20|20|20|20|20|20|
 |Izrada korisničkog sučelja|1||10|10|10|||
 |Povezivanje s bazom||3||||3||
 |Izrada backend|2|15||||15|2|

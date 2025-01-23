@@ -81,6 +81,8 @@
 
 # Dijagram pregleda promjena
 
+![image](https://github.com/user-attachments/assets/2e4f840f-2400-4f11-ab96-c8552f0ac365)
+
 
 ***
 

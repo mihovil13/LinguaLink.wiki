@@ -70,11 +70,11 @@
 |Zaključak i budući rad|||||||0.5|
 |Popis literature|||||||1|
 |Učenje novih tehnologija|20|20|20|20|20|20|20|
-|Izrada korisničkog sučelja|5||30|15|15|||
+|Izrada korisničkog sučelja|5||35|20|25|||
 |Povezivanje s bazom||10||||20|10|
-|Izrada backend|7|30||||30|7|
-|Izrada frontend|25|||15|10|||
-|Postavljanje na server||10|||2|||
+|Izrada backend|7|35||||35|7|
+|Izrada frontend|40|||20|10|||
+|Postavljanje na server||15|||2|||
 
 
 ***

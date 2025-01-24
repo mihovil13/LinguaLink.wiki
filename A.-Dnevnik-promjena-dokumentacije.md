@@ -30,4 +30,4 @@
 |0.16.1.|Opis dijagrama aktivnosti|Zekić|22.1.2025.|
 |0.17.|Budući rad i zaključak|Zekić|20.1.2025.|
 |0.18.|Ažuriranje dijagrama razreda|Šinjori, Jurgec|24.1.2025.|
-|0.1.|Pregled cijele dokumentacije i finalne izmjene|Zekić|24.1.2025.|
+|0.19.|Pregled cijele dokumentacije i finalne izmjene|Zekić|24.1.2025.|

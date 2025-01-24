@@ -18,6 +18,6 @@
 
 10. PostgreSQL dokumentacija, https://www.postgresql.org/  (siječanj 2025.)
 
-11. Git dokumetacija, https://github.com/git-guides
+11. Git dokumetacija, https://github.com/git-guides (siječanj 2025.)
 
-12. ChatGPT
+12. ChatGPT, https://chatgpt.com/

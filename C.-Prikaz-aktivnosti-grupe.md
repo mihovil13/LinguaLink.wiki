@@ -39,13 +39,6 @@
 
 ***
 
-
-# Plan rada
-
-
-***
-
-
 # Tablica aktivnosti
 || Dario Jurgec | Mihovil Mađerić | Zita Martinović| Adi Stajku | Borna Svjetličić | Adam Šinjori | Mia Zekić |
 |---|---|---|---|---|---|---|---|
@@ -87,3 +80,5 @@
 ***
 
 # Ključni izazovi i rješenja
+
+Ključni izazovi tijekom rada u grupi bili su kašnjenje u razvoju i tehnički problemi. Tijekom prvog ciklusa cijela je grupa odlučila kako ranije moramo krenuti u izradu određenih komponenti. Tijekom drugog ciklusa nije bilo većih kašnjenja u razvoju. Najveći tehnički problemi bili su riješeni uz zajedničku pomoć gdje je posebno bila važna pravovremena komunikacija između osoba na Frontend i Backend dijelu. 
